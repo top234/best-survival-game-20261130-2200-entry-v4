@@ -1,0 +1,37 @@
+// EMBERFROST II — Survive the White Night. Shared tuning constants.
+// One clear job: every number the game balances on lives here.
+export const VIEW_W = 1280;
+export const VIEW_H = 720;
+export const WORLD_W = 2600;
+export const WORLD_H = 1800;
+export const NIGHTS_TO_WIN = 3;
+export const DAY_LENGTH = 45; // seconds of daylight per cycle
+export const NIGHT_LENGTH = 30; // seconds of night per cycle
+export const PLAYER_SPEED = 265;
+export const PLAYER_RADIUS = 34;
+export const AXE_RANGE = 120;
+export const AXE_DAMAGE = 10;
+export const AXE_COOLDOWN = 0.45;
+export const TREE_HITS = 3;
+export const TREE_WOOD = 4;
+export const BUSH_BERRIES = 2;
+export const BUSH_REGROW = 40;
+export const CAMPFIRE_WOOD_COST = 5;
+export const CAMPFIRE_RADIUS = 170;
+export const CAMPFIRE_LIFE = 60;
+export const MAX_CAMPFIRES = 3;
+export const BEACON_FEED_WOOD = 5;
+export const BEACON_FEED_FUEL = 25;
+export const BEAR_HP = 30;
+export const BEAR_DAMAGE = 12;
+export const BEAR_SPEED = 125;
+export const WARMTH_DRAIN_DAY = 0.4;
+export const WARMTH_DRAIN_NIGHT = 1.3;
+export const WARMTH_DRAIN_STORM = 2.6;
+export const WARMTH_FIRE_GAIN = 14;
+export const HUNGER_DRAIN = 0.8;
+export const BERRY_HUNGER = 25;
+export const BERRY_HEAL = 5;
+export const STARVE_DAMAGE = 2;
+export const FREEZE_DAMAGE = 3;
+export const LIGHTHOUSE = { x: 1300, y: 900 };
