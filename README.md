@@ -1,5 +1,10 @@
 # EMBERFROST II — Survive the White Night
 
+[![make.fun](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/top234/best-survival-game-20261130-2200-entry-v4/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/top234/best-survival-game-20261130-2200-entry-v4/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
+
+
 A complete original 2D survival game for the make.fun competition
 **"Make the best survival game"** (`best-survival-game-20261130-2200`).
 
